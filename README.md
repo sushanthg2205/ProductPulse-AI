@@ -100,119 +100,119 @@ ProductPulse AI combines structured retail data and unstructured product documen
 
 ```text
 
-&#x20;                RETAIL DATA SOURCES
+                 RETAIL DATA SOURCES
 
-&#x20;                        |
+                         |
 
-&#x20;            Products and Customer Reviews
+             Products and Customer Reviews
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;               DATA INGESTION
+                DATA INGESTION
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                BRONZE LAYER
+                 BRONZE LAYER
 
-&#x20;             Raw Ingested Data
+              Raw Ingested Data
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                SILVER LAYER
+                 SILVER LAYER
 
-&#x20;         Cleaning and Data Validation
+          Cleaning and Data Validation
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                 GOLD LAYER
+                  GOLD LAYER
 
-&#x20;         Product and Category Analytics
+          Product and Category Analytics
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                 DATABRICKS
+                  DATABRICKS
 
-&#x20;             Unity Catalog + Delta
+              Unity Catalog + Delta
 
-&#x20;                        |
+                         |
 
-&#x20;            +-----------+-----------+
+             +-----------+-----------+
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            v                       v
+             v                       v
 
-&#x20;     STRUCTURED DATA          PDF DOCUMENTS
+      STRUCTURED DATA          PDF DOCUMENTS
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            |                 PDF Extraction
+             |                 PDF Extraction
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            |                 Text Chunking
+             |                 Text Chunking
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            |                  Embeddings
+             |                  Embeddings
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            |                 Semantic Search
+             |                 Semantic Search
 
-&#x20;            |                       |
+             |                       |
 
-&#x20;            +-----------+-----------+
+             +-----------+-----------+
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                 AI AGENT
+                  AI AGENT
 
-&#x20;            LLM-Based Tool Planning
+             LLM-Based Tool Planning
 
-&#x20;                        |
+                         |
 
-&#x20;      +-----------------+-----------------+
+       +-----------------+-----------------+
 
-&#x20;      |                 |                 |
+       |                 |                 |
 
-&#x20;      v                 v                 v
+       v                 v                 v
 
-&#x20; Product Search   Product Compare    Review Analysis
+  Product Search   Product Compare    Review Analysis
 
-&#x20;      |
+       |
 
-&#x20;      +-----------------+-----------------+
+       +-----------------+-----------------+
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;               CATEGORY ANALYTICS
+                CATEGORY ANALYTICS
 
-&#x20;                        |
+                         |
 
-&#x20;                        v
+                         v
 
-&#x20;                 STREAMLIT APP
+                  STREAMLIT APP
 
-&#x20;                /             \\
+                 /             \\
 
-&#x20;               v               v
+                v               v
 
-&#x20;          AI CHATBOT       DASHBOARD
+           AI CHATBOT       DASHBOARD
 
 ```
 
@@ -342,7 +342,7 @@ The AI agent uses LLM-based tool planning to select the appropriate function bas
 
 **Product Search**
 
-- Show me Samsung mobile phones below â‚¹50,000.
+- Show me Samsung mobile phones below INR50,000.
 
 
 
@@ -442,89 +442,89 @@ ProductPulse-AI/
 
 |
 
-â”œâ”€â”€ app/
+|-- app/
 
-â”‚   â”œâ”€â”€ app.py
+|   |-- app.py
 
-â”‚   â”œâ”€â”€ pages/
+|   |-- pages/
 
-â”‚   â”‚   â””â”€â”€ 1_Product_Dashboard.py
+|   |   `-- 1_Product_Dashboard.py
 
-â”‚   â””â”€â”€ utils/
+|   `-- utils/
 
-â”‚       â”œâ”€â”€ databricks_client.py
+|       |-- databricks_client.py
 
-â”‚       â””â”€â”€ productpulse_agent.py
-
-|
-
-â”œâ”€â”€ data/
-
-â”‚   â”œâ”€â”€ generate_data.py
-
-â”‚   â”œâ”€â”€ products.csv
-
-â”‚   â”œâ”€â”€ reviews.csv
-
-â”‚   â”œâ”€â”€ bronze/
-
-â”‚   â”œâ”€â”€ silver/
-
-â”‚   â”œâ”€â”€ gold/
-
-â”‚   â”œâ”€â”€ pdfs/
-
-â”‚   â”œâ”€â”€ extracted/
-
-â”‚   â”œâ”€â”€ chunks/
-
-â”‚   â””â”€â”€ embeddings/
+|       `-- productpulse_agent.py
 
 |
 
-â”œâ”€â”€ notebooks/
+|-- data/
+
+|   |-- generate_data.py
+
+|   |-- products.csv
+
+|   |-- reviews.csv
+
+|   |-- bronze/
+
+|   |-- silver/
+
+|   |-- gold/
+
+|   |-- pdfs/
+
+|   |-- extracted/
+
+|   |-- chunks/
+
+|   `-- embeddings/
 
 |
 
-â”œâ”€â”€ resources/
+|-- notebooks/
 
 |
 
-â”œâ”€â”€ src/
-
-â”‚   â”œâ”€â”€ bronze/
-
-â”‚   â”œâ”€â”€ silver/
-
-â”‚   â”œâ”€â”€ gold/
-
-â”‚   â”œâ”€â”€ documents/
-
-â”‚   â””â”€â”€ rag/
+|-- resources/
 
 |
 
-â”œâ”€â”€ tests/
+|-- src/
 
-â”‚   â”œâ”€â”€ unit/
+|   |-- bronze/
 
-â”‚   â”‚   â”œâ”€â”€ test_databricks_client.py
+|   |-- silver/
 
-â”‚   â”‚   â””â”€â”€ test_productpulse_agent.py
+|   |-- gold/
 
-â”‚   â”œâ”€â”€ integration/
+|   |-- documents/
 
-â”‚   â”‚   â””â”€â”€ test_databricks_tables.py
-
-â”‚   â””â”€â”€ test-results.xml
+|   `-- rag/
 
 |
 
-â”œâ”€â”€ requirements.txt
+|-- tests/
 
-â”œâ”€â”€ .gitignore
+|   |-- unit/
 
-â””â”€â”€ README.md
+|   |   |-- test_databricks_client.py
+
+|   |   `-- test_productpulse_agent.py
+
+|   |-- integration/
+
+|   |   `-- test_databricks_tables.py
+
+|   `-- test-results.xml
+
+|
+
+|-- requirements.txt
+
+|-- .gitignore
+
+`-- README.md
 
 ```
 
