@@ -1,0 +1,28 @@
+﻿SAMSUNG GALAXY S24 - PRODUCT MANUAL
+
+1. BATTERY CARE
+To improve battery life, reduce screen brightness, enable power saving mode, and close unused applications.
+Avoid exposing the device to extreme temperatures.
+
+2. CHARGING
+Use a compatible USB-C charger.
+Do not use damaged charging cables.
+Disconnect the charger when the device becomes unusually hot.
+
+3. CAMERA
+Open the Camera application to capture photos and videos.
+Clean the camera lens with a soft microfiber cloth.
+Use the appropriate camera mode for different lighting conditions.
+
+4. WIFI TROUBLESHOOTING
+Check whether WiFi is enabled.
+Restart the router and reconnect to the network.
+If the problem continues, restart the phone.
+
+5. DEVICE RESTART
+Press and hold the side and volume down buttons to access the power menu.
+Select Restart.
+
+6. SAFETY
+Keep the device away from water unless its specifications explicitly support water resistance.
+Use compatible accessories.

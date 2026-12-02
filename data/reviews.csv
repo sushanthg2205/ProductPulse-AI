@@ -1,0 +1,101 @@
+review_id,product_id,rating,review
+R101,P121,1,Excellent product and good quality
+R102,P124,3,Value for money
+R103,P108,2,Very good performance
+R104,P122,5,Very good performance
+R105,P119,4,Excellent product and good quality
+R106,P101,1,Value for money
+R107,P108,5,Customer support was helpful
+R108,P101,5,Value for money
+R109,P123,5,Not satisfied with the product
+R110,P108,4,Customer support was helpful
+R111,P109,1,Battery life is average
+R112,P123,4,Delivery was fast
+R113,P109,2,Value for money
+R114,P125,3,Very good performance
+R115,P103,4,Very good performance
+R116,P112,3,Customer support was helpful
+R117,P109,1,Good features and design
+R118,P118,1,Not satisfied with the product
+R119,P103,5,Product quality is impressive
+R120,P127,5,Delivery was fast
+R121,P119,2,Very good performance
+R122,P102,2,Product quality is impressive
+R123,P103,2,Very good performance
+R124,P113,3,Good features and design
+R125,P121,3,Battery life is average
+R126,P112,3,Value for money
+R127,P122,3,Very good performance
+R128,P120,2,Camera quality is excellent
+R129,P124,2,Battery life is average
+R130,P115,4,Product quality is impressive
+R131,P130,5,Value for money
+R132,P122,3,Excellent product and good quality
+R133,P108,1,Delivery was fast
+R134,P113,3,Very good performance
+R135,P107,5,Delivery was fast
+R136,P107,4,Not satisfied with the product
+R137,P129,4,Battery life is average
+R138,P109,2,Value for money
+R139,P124,5,Camera quality is excellent
+R140,P109,5,Not satisfied with the product
+R141,P129,5,Not satisfied with the product
+R142,P112,2,Battery life is average
+R143,P117,4,Very good performance
+R144,P125,1,Very good performance
+R145,P105,2,Not satisfied with the product
+R146,P120,1,Not satisfied with the product
+R147,P113,5,Good features and design
+R148,P117,3,Camera quality is excellent
+R149,P128,1,Very good performance
+R150,P122,5,Product quality is impressive
+R151,P125,3,Very good performance
+R152,P110,4,Battery life is average
+R153,P115,1,Product quality is impressive
+R154,P117,2,Camera quality is excellent
+R155,P130,1,Product quality is impressive
+R156,P127,5,Customer support was helpful
+R157,P107,2,Delivery was fast
+R158,P125,2,Camera quality is excellent
+R159,P125,5,Excellent product and good quality
+R160,P120,3,Good features and design
+R161,P101,1,Delivery was fast
+R162,P129,3,Value for money
+R163,P102,2,Customer support was helpful
+R164,P103,1,Good features and design
+R165,P127,1,Camera quality is excellent
+R166,P125,2,Battery life is average
+R167,P122,4,Camera quality is excellent
+R168,P106,3,Camera quality is excellent
+R169,P128,5,Not satisfied with the product
+R170,P107,5,Value for money
+R171,P123,3,Not satisfied with the product
+R172,P122,3,Good features and design
+R173,P129,5,Good features and design
+R174,P104,2,Value for money
+R175,P103,3,Excellent product and good quality
+R176,P119,5,Value for money
+R177,P119,2,Excellent product and good quality
+R178,P103,1,Value for money
+R179,P103,1,Delivery was fast
+R180,P103,5,Value for money
+R181,P109,4,Value for money
+R182,P118,2,Customer support was helpful
+R183,P119,4,Value for money
+R184,P126,4,Not satisfied with the product
+R185,P107,1,Very good performance
+R186,P122,4,Delivery was fast
+R187,P114,4,Good features and design
+R188,P128,1,Very good performance
+R189,P102,4,Delivery was fast
+R190,P126,1,Value for money
+R191,P107,2,Camera quality is excellent
+R192,P115,2,Not satisfied with the product
+R193,P106,3,Good features and design
+R194,P108,1,Good features and design
+R195,P126,5,Very good performance
+R196,P102,5,Excellent product and good quality
+R197,P103,2,Battery life is average
+R198,P114,4,Good features and design
+R199,P107,4,Excellent product and good quality
+R200,P106,4,Excellent product and good quality

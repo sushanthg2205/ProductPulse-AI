@@ -1,0 +1,6 @@
+category,total_products,average_product_price,average_product_rating,total_stock,total_reviews
+Camera,2,78500.0,4.65,35,8
+Headphones,3,11166.666666666666,4.3999999999999995,310,8
+Laptop,10,75700.0,4.41,465,34
+Mobile,12,52500.0,4.5,1380,45
+Television,3,86666.66666666667,4.633333333333333,60,5
