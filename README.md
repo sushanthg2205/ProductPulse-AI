@@ -1,4 +1,4 @@
-\# ProductPulse AI – Retail Product Intelligence \& Support Copilot
+# ProductPulse AI – Retail Product Intelligence & Support Copilot
 
 
 
@@ -6,7 +6,7 @@ An AI-powered retail product intelligence platform that combines Data Engineerin
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -18,29 +18,29 @@ Finding relevant products, comparing product performance, analyzing customer fee
 
 
 
-\*\*ProductPulse AI\*\* addresses these challenges through a data engineering pipeline and an AI-powered customer support assistant.
+**ProductPulse AI** addresses these challenges through a data engineering pipeline and an AI-powered customer support assistant.
 
 
 
 The platform provides:
 
-\- Product search using natural-language questions.
+- Product search using natural-language questions.
 
-\- Product comparison.
+- Product comparison.
 
-\- Customer review analysis.
+- Customer review analysis.
 
-\- Category-wise product analytics.
+- Category-wise product analytics.
 
-\- Product manual question answering using RAG.
+- Product manual question answering using RAG.
 
-\- Interactive inventory and analytics dashboard.
+- Interactive inventory and analytics dashboard.
 
-\- CSV, Excel, and PDF dashboard exports.
+- CSV, Excel, and PDF dashboard exports.
 
 
 
-\## 2. Business Problem
+## 2. Business Problem
 
 
 
@@ -56,7 +56,7 @@ ProductPulse AI combines structured retail data and unstructured product documen
 
 
 
-\## 3. Technology Stack
+## 3. Technology Stack
 
 
 
@@ -94,7 +94,7 @@ ProductPulse AI combines structured retail data and unstructured product documen
 
 
 
-\## 4. Architecture
+## 4. Architecture
 
 
 
@@ -218,11 +218,11 @@ ProductPulse AI combines structured retail data and unstructured product documen
 
 
 
-\*\*Implementation note:\*\* The local CSV-based Bronze, Silver, and Gold pipeline demonstrates data processing. The Databricks environment contains the Delta product, review, and manual chunk tables used by the connected application.
+**Implementation note:** The local CSV-based Bronze, Silver, and Gold pipeline demonstrates data processing. The Databricks environment contains the Delta product, review, and manual chunk tables used by the connected application.
 
 
 
-\## 5. Data Engineering Pipeline
+## 5. Data Engineering Pipeline
 
 
 
@@ -230,45 +230,45 @@ The project uses a Bronze–Silver–Gold data processing approach.
 
 
 
-\### Bronze Layer
+### Bronze Layer
 
-\- Ingests product and customer review data.
+- Ingests product and customer review data.
 
-\- Adds ingestion timestamps.
+- Adds ingestion timestamps.
 
-\- Stores raw ingested records.
-
-
-
-\### Silver Layer
-
-\- Removes duplicate records.
-
-\- Validates mandatory fields.
-
-\- Checks product prices and stock quantities.
-
-\- Validates review ratings.
-
-\- Checks data quality.
+- Stores raw ingested records.
 
 
 
-\### Gold Layer
+### Silver Layer
 
-\- Calculates product review statistics.
+- Removes duplicate records.
 
-\- Calculates average review ratings.
+- Validates mandatory fields.
 
-\- Identifies positive and negative reviews.
+- Checks product prices and stock quantities.
 
-\- Generates category-wise product analytics.
+- Validates review ratings.
 
-\- Produces analytics-ready datasets.
+- Checks data quality.
 
 
 
-\## 6. RAG Pipeline – Product Manual Question Answering
+### Gold Layer
+
+- Calculates product review statistics.
+
+- Calculates average review ratings.
+
+- Identifies positive and negative reviews.
+
+- Generates category-wise product analytics.
+
+- Produces analytics-ready datasets.
+
+
+
+## 6. RAG Pipeline – Product Manual Question Answering
 
 
 
@@ -280,31 +280,31 @@ Processing steps:
 
 
 
-1\. Load a product manual PDF.
+1. Load a product manual PDF.
 
-2\. Extract text using PyPDF.
+2. Extract text using PyPDF.
 
-3\. Split the extracted text into smaller chunks.
+3. Split the extracted text into smaller chunks.
 
-4\. Generate embeddings for the chunks.
+4. Generate embeddings for the chunks.
 
-5\. Store embeddings and chunk information in a Databricks Delta table.
+5. Store embeddings and chunk information in a Databricks Delta table.
 
-6\. Convert the customer question into an embedding.
+6. Convert the customer question into an embedding.
 
-7\. Retrieve relevant chunks using cosine similarity.
+7. Retrieve relevant chunks using cosine similarity.
 
-8\. Pass retrieved context to the LLM.
+8. Pass retrieved context to the LLM.
 
-9\. Generate a customer-friendly answer.
-
-
-
-\*\*Embedding model:\*\* `system.ai.gte-large-en`
+9. Generate a customer-friendly answer.
 
 
 
-\*\*LLM:\*\* `system.ai.qwen3-next-80b-a3b-instruct`
+**Embedding model:** `system.ai.gte-large-en`
+
+
+
+**LLM:** `system.ai.qwen3-next-80b-a3b-instruct`
 
 
 
@@ -312,7 +312,7 @@ The project uses a synthetic Samsung Galaxy S24 sample manual created for demons
 
 
 
-\## 7. AI Agent Capabilities
+## 7. AI Agent Capabilities
 
 
 
@@ -336,41 +336,41 @@ The AI agent uses LLM-based tool planning to select the appropriate function bas
 
 
 
-\### Example Customer Questions
+### Example Customer Questions
 
 
 
-\*\*Product Search\*\*
+**Product Search**
 
-\- Show me Samsung mobile phones below ₹50,000.
-
-
-
-\*\*Product Comparison\*\*
-
-\- Compare product P101 and product P102.
+- Show me Samsung mobile phones below â‚¹50,000.
 
 
 
-\*\*Review Analysis\*\*
+**Product Comparison**
 
-\- Show me all customer reviews for product P101.
-
-
-
-\*\*Category Analytics\*\*
-
-\- Show me category-wise product analytics.
+- Compare product P101 and product P102.
 
 
 
-\*\*Manual Question Answering\*\*
+**Review Analysis**
 
-\- How should I take care of the Samsung Galaxy S24 battery?
+- Show me all customer reviews for product P101.
 
 
 
-\## 8. Streamlit Application
+**Category Analytics**
+
+- Show me category-wise product analytics.
+
+
+
+**Manual Question Answering**
+
+- How should I take care of the Samsung Galaxy S24 battery?
+
+
+
+## 8. Streamlit Application
 
 
 
@@ -378,61 +378,61 @@ The application provides two main interfaces.
 
 
 
-\### AI Chatbot
+### AI Chatbot
 
-\- Natural-language product questions.
+- Natural-language product questions.
 
-\- AI-powered product search.
+- AI-powered product search.
 
-\- Product comparisons.
+- Product comparisons.
 
-\- Customer review summaries.
+- Customer review summaries.
 
-\- Category analytics.
+- Category analytics.
 
-\- Manual-based question answering.
+- Manual-based question answering.
 
-\- Chat history and error handling.
-
-
-
-\### Product Dashboard
-
-\- Total products.
-
-\- Total stock.
-
-\- Average product rating.
-
-\- Inventory value.
-
-\- Category-wise analytics.
-
-\- Low-stock monitoring.
-
-\- Customer review ratings.
-
-\- Customer sentiment analysis.
-
-\- Product inventory table.
+- Chat history and error handling.
 
 
 
-\### Report Downloads
+### Product Dashboard
+
+- Total products.
+
+- Total stock.
+
+- Average product rating.
+
+- Inventory value.
+
+- Category-wise analytics.
+
+- Low-stock monitoring.
+
+- Customer review ratings.
+
+- Customer sentiment analysis.
+
+- Product inventory table.
+
+
+
+### Report Downloads
 
 
 
 The dashboard supports:
 
-\- CSV export.
+- CSV export.
 
-\- Excel export.
+- Excel export.
 
-\- PDF report generation.
+- PDF report generation.
 
 
 
-\## 9. Project Structure
+## 9. Project Structure
 
 
 
@@ -442,113 +442,113 @@ ProductPulse-AI/
 
 |
 
-├── app/
+â”œâ”€â”€ app/
 
-│   ├── app.py
+â”‚   â”œâ”€â”€ app.py
 
-│   ├── pages/
+â”‚   â”œâ”€â”€ pages/
 
-│   │   └── 1\_Product\_Dashboard.py
+â”‚   â”‚   â””â”€â”€ 1_Product_Dashboard.py
 
-│   └── utils/
+â”‚   â””â”€â”€ utils/
 
-│       ├── databricks\_client.py
+â”‚       â”œâ”€â”€ databricks_client.py
 
-│       └── productpulse\_agent.py
-
-|
-
-├── data/
-
-│   ├── generate\_data.py
-
-│   ├── products.csv
-
-│   ├── reviews.csv
-
-│   ├── bronze/
-
-│   ├── silver/
-
-│   ├── gold/
-
-│   ├── pdfs/
-
-│   ├── extracted/
-
-│   ├── chunks/
-
-│   └── embeddings/
+â”‚       â””â”€â”€ productpulse_agent.py
 
 |
 
-├── notebooks/
+â”œâ”€â”€ data/
+
+â”‚   â”œâ”€â”€ generate_data.py
+
+â”‚   â”œâ”€â”€ products.csv
+
+â”‚   â”œâ”€â”€ reviews.csv
+
+â”‚   â”œâ”€â”€ bronze/
+
+â”‚   â”œâ”€â”€ silver/
+
+â”‚   â”œâ”€â”€ gold/
+
+â”‚   â”œâ”€â”€ pdfs/
+
+â”‚   â”œâ”€â”€ extracted/
+
+â”‚   â”œâ”€â”€ chunks/
+
+â”‚   â””â”€â”€ embeddings/
 
 |
 
-├── resources/
+â”œâ”€â”€ notebooks/
 
 |
 
-├── src/
-
-│   ├── bronze/
-
-│   ├── silver/
-
-│   ├── gold/
-
-│   ├── documents/
-
-│   └── rag/
+â”œâ”€â”€ resources/
 
 |
 
-├── tests/
+â”œâ”€â”€ src/
 
-│   ├── unit/
+â”‚   â”œâ”€â”€ bronze/
 
-│   │   ├── test\_databricks\_client.py
+â”‚   â”œâ”€â”€ silver/
 
-│   │   └── test\_productpulse\_agent.py
+â”‚   â”œâ”€â”€ gold/
 
-│   ├── integration/
+â”‚   â”œâ”€â”€ documents/
 
-│   │   └── test\_databricks\_tables.py
-
-│   └── test-results.xml
+â”‚   â””â”€â”€ rag/
 
 |
 
-├── requirements.txt
+â”œâ”€â”€ tests/
 
-├── .gitignore
+â”‚   â”œâ”€â”€ unit/
 
-└── README.md
+â”‚   â”‚   â”œâ”€â”€ test_databricks_client.py
+
+â”‚   â”‚   â””â”€â”€ test_productpulse_agent.py
+
+â”‚   â”œâ”€â”€ integration/
+
+â”‚   â”‚   â””â”€â”€ test_databricks_tables.py
+
+â”‚   â””â”€â”€ test-results.xml
+
+|
+
+â”œâ”€â”€ requirements.txt
+
+â”œâ”€â”€ .gitignore
+
+â””â”€â”€ README.md
 
 ```
 
 
 
-\## 10. Installation and Setup
+## 10. Installation and Setup
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Python 3.11
+- Python 3.11
 
-\- Databricks workspace
+- Databricks workspace
 
-\- Databricks SQL Warehouse
+- Databricks SQL Warehouse
 
-\- Databricks access token with required permissions
+- Databricks access token with required permissions
 
 
 
-\### Step 1 – Clone the repository
+### Step 1 – Clone the repository
 
 
 
@@ -564,7 +564,7 @@ cd ProductPulse-AI
 
 
 
-\### Step 2 – Create a virtual environment
+### Step 2 – Create a virtual environment
 
 
 
@@ -582,13 +582,13 @@ Activate it on Windows:
 
 ```powershell
 
-.\\venv\\Scripts\\Activate.ps1
+.\venv\Scripts\Activate.ps1
 
 ```
 
 
 
-\### Step 3 – Install dependencies
+### Step 3 – Install dependencies
 
 
 
@@ -600,7 +600,7 @@ python -m pip install -r requirements.txt
 
 
 
-\### Step 4 – Configure environment variables
+### Step 4 – Configure environment variables
 
 
 
@@ -614,11 +614,11 @@ Add your own Databricks connection details:
 
 ```env
 
-DATABRICKS\_SERVER\_HOSTNAME=your-workspace-host
+DATABRICKS_SERVER_HOSTNAME=your-workspace-host
 
-DATABRICKS\_HTTP\_PATH=your-sql-warehouse-http-path
+DATABRICKS_HTTP_PATH=your-sql-warehouse-http-path
 
-DATABRICKS\_TOKEN=your-access-token
+DATABRICKS_TOKEN=your-access-token
 
 ```
 
@@ -628,7 +628,7 @@ Never commit `.env` or expose your Databricks access token.
 
 
 
-\### Step 5 – Run the application
+### Step 5 – Run the application
 
 
 
