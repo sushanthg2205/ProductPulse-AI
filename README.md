@@ -365,6 +365,36 @@ python -m streamlit run app/app.py
 
 The application will open in your browser.
 
+
+## 📸 Project Screenshots
+
+### 1. Product Search
+![Product Search](screenshots/1.Product_Search.png)
+
+### 2. Product Comparison
+![Product Comparison](screenshots/02_Product_Comparison.png)
+
+### 3. Customer Review Analysis
+![Customer Review Analysis](screenshots/03_Customer_Review_Analysis.png.png)
+
+### 4. Category Analytics
+![Category Analytics](screenshots/04_Category_Analytics.png)
+
+### 5. RAG Manual Search
+![RAG Manual Search](screenshots/05_RAG_Manual_Search.png)
+
+### 6. Product Dashboard
+![Product Dashboard](screenshots/06_Product_Dashboard.png.png)
+
+### 7. Databricks Products Table
+![Products Table](screenshots/08a_Databricks_Products_Table.png)
+
+### 8. Databricks Reviews Table
+![Reviews Table](screenshots/08b_Databricks_Reviews_Table.png)
+
+### 9. Databricks Manual Chunks Table
+![Manual Chunks Table](screenshots/8c_Databricks_Manual_Chunks_Table.png)
+
 ---
 
 ## GitHub Repository
